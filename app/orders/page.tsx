@@ -11,27 +11,24 @@ export default function OrdersPage() {
   const orders = [
     {
       id: "#ORD-2024-001",
-      customer: "Rajesh Kumar",
       items: 3,
-      total: "₹1,245",
+      total: "₺1,245",
       status: "Delivered",
       time: "2 hours ago",
     },
     {
       id: "#ORD-2024-002",
-      customer: "Priya Sharma",
       items: 5,
-      total: "₹2,890",
+      total: "₺2,890",
       status: "Processing",
       time: "1 hour ago",
     },
-    { id: "#ORD-2024-003", customer: "Amit Singh", items: 2, total: "₹856", status: "Shipped", time: "30 min ago" },
-    { id: "#ORD-2024-004", customer: "Sneha Patel", items: 7, total: "₹3,450", status: "Pending", time: "15 min ago" },
+    { id: "#ORD-2024-003", items: 2, total: "₺856", status: "Shipped", time: "30 min ago" },
+    { id: "#ORD-2024-004", items: 7, total: "₺3,450", status: "Pending", time: "15 min ago" },
     {
       id: "#ORD-2024-005",
-      customer: "Vikram Gupta",
       items: 1,
-      total: "₹12,500",
+      total: "₺12,500",
       status: "Cancelled",
       time: "10 min ago",
     },
@@ -42,7 +39,7 @@ export default function OrdersPage() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-3xl font-bold">Orders Management</h1>
-          <p className="text-muted-foreground">Track and manage customer orders</p>
+          <p className="text-muted-foreground">Track and manage orders</p>
         </div>
         <div className="flex items-center space-x-4">
           <Button variant="outline">Export Orders</Button>
@@ -95,7 +92,7 @@ export default function OrdersPage() {
             <Truck className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹2,456</div>
+            <div className="text-2xl font-bold">₺2,456</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-green-600">+12.5%</span> from last week
             </p>
@@ -150,7 +147,7 @@ export default function OrdersPage() {
       <Card>
         <CardHeader>
           <CardTitle>Recent Orders</CardTitle>
-          <CardDescription>Latest customer orders and their status</CardDescription>
+          <CardDescription>Latest orders and their status</CardDescription>
         </CardHeader>
         <CardContent>
           <div className="flex items-center space-x-4 mb-6">
@@ -192,7 +189,7 @@ export default function OrdersPage() {
                   </div>
                   <div>
                     <h3 className="font-medium">{order.id}</h3>
-                    <p className="text-sm text-muted-foreground">{order.customer}</p>
+
                   </div>
                 </div>
                 <div className="flex items-center space-x-6">
@@ -254,8 +251,7 @@ export default function OrdersPage() {
               <Badge variant="default">98.5%</Badge>
             </div>
             <div className="flex justify-between items-center">
-              <span className="text-sm">Customer Satisfaction</span>
-              <Badge variant="default">4.8/5</Badge>
+
             </div>
           </CardContent>
         </Card>

@@ -44,7 +44,7 @@ const menuItems = [
   { title: "Inventory", icon: Package },
   { title: "Orders", icon: ShoppingCart },
   { title: "Analytics", icon: TrendingUp },
-  { title: "Customers", icon: Users },
+
 ]
 
 export default function DarkStoreDashboard() {
@@ -132,7 +132,7 @@ export default function DarkStoreDashboard() {
                   <DollarSign className="h-4 w-4 text-muted-foreground" />
                 </CardHeader>
                 <CardContent>
-                  <div className="text-2xl font-bold">₹3,45,231</div>
+                  <div className="text-2xl font-bold">₺3,45,231</div>
                   <p className="text-xs text-muted-foreground">
                     <span className="text-green-600">+12.5%</span> from last week
                   </p>
@@ -226,8 +226,7 @@ export default function DarkStoreDashboard() {
                     <Badge variant="secondary">12 min</Badge>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Customer Satisfaction</span>
-                    <Badge variant="default">4.7/5</Badge>
+
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm">Inventory Turnover</span>
@@ -243,19 +242,19 @@ export default function DarkStoreDashboard() {
                 <CardContent className="space-y-4">
                   <div className="flex justify-between items-center">
                     <span className="text-sm">Procurement Cost</span>
-                    <span className="font-medium">₹2,45,680</span>
+                    <span className="font-medium">₺2,45,680</span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm">Storage Cost</span>
-                    <span className="font-medium">₹18,450</span>
+                    <span className="font-medium">₺18,450</span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm">Operational Cost</span>
-                    <span className="font-medium">₹32,100</span>
+                    <span className="font-medium">₺32,100</span>
                   </div>
                   <div className="flex justify-between items-center border-t pt-2">
                     <span className="text-sm font-medium">Total Cost</span>
-                    <span className="font-bold">₹2,96,230</span>
+                    <span className="font-bold">₺2,96,230</span>
                   </div>
                 </CardContent>
               </Card>

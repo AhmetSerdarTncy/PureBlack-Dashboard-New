@@ -38,7 +38,7 @@ export default function FinancialPage() {
             <DollarSign className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹12,45,680</div>
+            <div className="text-2xl font-bold">₺12,45,680</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-green-600">+18.2%</span> from last month
             </p>
@@ -51,7 +51,7 @@ export default function FinancialPage() {
             <TrendingUp className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹3,54,200</div>
+            <div className="text-2xl font-bold">₺3,54,200</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-green-600">+12.5%</span> from last month
             </p>
@@ -64,7 +64,7 @@ export default function FinancialPage() {
             <TrendingDown className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹8,91,480</div>
+            <div className="text-2xl font-bold">₺8,91,480</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-red-600">+5.1%</span> from last month
             </p>
@@ -77,7 +77,7 @@ export default function FinancialPage() {
             <Wallet className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹2,15,340</div>
+            <div className="text-2xl font-bold">₺2,15,340</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-green-600">+8.7%</span> from last month
             </p>
@@ -99,7 +99,7 @@ export default function FinancialPage() {
                 <div className="w-20 h-2 bg-muted rounded-full">
                   <div className="w-16 h-2 bg-blue-600 rounded-full"></div>
                 </div>
-                <span className="text-sm font-medium">₹4,85,200</span>
+                <span className="text-sm font-medium">₺4,85,200</span>
               </div>
             </div>
             <div className="flex justify-between items-center">
@@ -108,7 +108,7 @@ export default function FinancialPage() {
                 <div className="w-20 h-2 bg-muted rounded-full">
                   <div className="w-12 h-2 bg-green-600 rounded-full"></div>
                 </div>
-                <span className="text-sm font-medium">₹3,21,450</span>
+                <span className="text-sm font-medium">₺3,21,450</span>
               </div>
             </div>
             <div className="flex justify-between items-center">
@@ -117,7 +117,7 @@ export default function FinancialPage() {
                 <div className="w-20 h-2 bg-muted rounded-full">
                   <div className="w-10 h-2 bg-purple-600 rounded-full"></div>
                 </div>
-                <span className="text-sm font-medium">₹2,68,900</span>
+                <span className="text-sm font-medium">₺2,68,900</span>
               </div>
             </div>
             <div className="flex justify-between items-center">
@@ -126,7 +126,7 @@ export default function FinancialPage() {
                 <div className="w-20 h-2 bg-muted rounded-full">
                   <div className="w-8 h-2 bg-orange-600 rounded-full"></div>
                 </div>
-                <span className="text-sm font-medium">₹1,70,130</span>
+                <span className="text-sm font-medium">₺1,70,130</span>
               </div>
             </div>
           </CardContent>
@@ -140,27 +140,27 @@ export default function FinancialPage() {
           <CardContent className="space-y-4">
             <div className="flex justify-between items-center">
               <span className="text-sm">Procurement</span>
-              <Badge variant="outline">₹5,45,200</Badge>
+              <Badge variant="outline">₺5,45,200</Badge>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm">Staff Salaries</span>
-              <Badge variant="outline">₹1,85,400</Badge>
+              <Badge variant="outline">₺1,85,400</Badge>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm">Utilities</span>
-              <Badge variant="outline">₹65,800</Badge>
+              <Badge variant="outline">₺65,800</Badge>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm">Marketing</span>
-              <Badge variant="outline">₹45,200</Badge>
+              <Badge variant="outline">₺45,200</Badge>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm">Technology</span>
-              <Badge variant="outline">₹35,680</Badge>
+              <Badge variant="outline">₺35,680</Badge>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm">Other</span>
-              <Badge variant="outline">₹14,200</Badge>
+              <Badge variant="outline">₺14,200</Badge>
             </div>
           </CardContent>
         </Card>
@@ -179,7 +179,7 @@ export default function FinancialPage() {
               <div>
                 <p className="text-sm font-medium">Credit Cards</p>
                 <p className="text-2xl font-bold">45%</p>
-                <p className="text-xs text-muted-foreground">₹5,60,556</p>
+                <p className="text-xs text-muted-foreground">₺5,60,556</p>
               </div>
             </div>
             <div className="flex items-center space-x-3 p-4 border rounded-lg">
@@ -187,7 +187,7 @@ export default function FinancialPage() {
               <div>
                 <p className="text-sm font-medium">Digital Wallets</p>
                 <p className="text-2xl font-bold">32%</p>
-                <p className="text-xs text-muted-foreground">₹3,98,617</p>
+                <p className="text-xs text-muted-foreground">₺3,98,617</p>
               </div>
             </div>
             <div className="flex items-center space-x-3 p-4 border rounded-lg">
@@ -195,7 +195,7 @@ export default function FinancialPage() {
               <div>
                 <p className="text-sm font-medium">Cash</p>
                 <p className="text-2xl font-bold">18%</p>
-                <p className="text-xs text-muted-foreground">₹2,24,222</p>
+                <p className="text-xs text-muted-foreground">₺2,24,222</p>
               </div>
             </div>
             <div className="flex items-center space-x-3 p-4 border rounded-lg">
@@ -203,7 +203,7 @@ export default function FinancialPage() {
               <div>
                 <p className="text-sm font-medium">Bank Transfer</p>
                 <p className="text-2xl font-bold">5%</p>
-                <p className="text-xs text-muted-foreground">₹62,285</p>
+                <p className="text-xs text-muted-foreground">₺62,285</p>
               </div>
             </div>
           </div>

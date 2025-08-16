@@ -30,7 +30,7 @@ const menuItems = [
   { title: "Inventory", icon: Package, href: "/inventory" },
   { title: "Orders", icon: ShoppingCart, href: "/orders" },
   { title: "Analytics", icon: TrendingUp, href: "/analytics" },
-  { title: "Customers", icon: Users, href: "/customers" },
+
 ]
 
 export default function LayoutWrapper({ children }: { children: React.ReactNode }) {

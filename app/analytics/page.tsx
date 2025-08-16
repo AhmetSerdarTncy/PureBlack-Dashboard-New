@@ -72,16 +72,7 @@ export default function AnalyticsPage() {
         </Card>
 
         <Card>
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">Customer LTV</CardTitle>
-            <Users className="h-4 w-4 text-muted-foreground" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-2xl font-bold">₹8,450</div>
-            <p className="text-xs text-muted-foreground">
-              <span className="text-green-600">+15.2%</span> from last month
-            </p>
-          </CardContent>
+
         </Card>
       </div>
 
@@ -90,7 +81,7 @@ export default function AnalyticsPage() {
         <Card>
           <CardHeader>
             <CardTitle>Traffic Sources</CardTitle>
-            <CardDescription>Where your customers are coming from</CardDescription>
+            <CardDescription>Where your users are coming from</CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex justify-between items-center">
@@ -133,28 +124,7 @@ export default function AnalyticsPage() {
         </Card>
 
         <Card>
-          <CardHeader>
-            <CardTitle>Customer Behavior</CardTitle>
-            <CardDescription>User engagement patterns</CardDescription>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            <div className="flex justify-between items-center">
-              <span className="text-sm">Page Views per Session</span>
-              <Badge variant="outline">3.2</Badge>
-            </div>
-            <div className="flex justify-between items-center">
-              <span className="text-sm">Return Visitor Rate</span>
-              <Badge variant="default">68.5%</Badge>
-            </div>
-            <div className="flex justify-between items-center">
-              <span className="text-sm">Cart Abandonment Rate</span>
-              <Badge variant="secondary">32.1%</Badge>
-            </div>
-            <div className="flex justify-between items-center">
-              <span className="text-sm">Mobile Traffic</span>
-              <Badge variant="outline">72.3%</Badge>
-            </div>
-          </CardContent>
+
         </Card>
       </div>
 
@@ -171,19 +141,19 @@ export default function AnalyticsPage() {
               <div className="space-y-2">
                 <div className="flex justify-between items-center">
                   <span className="text-sm">Samsung Galaxy S24</span>
-                  <span className="text-sm font-medium">₹9,60,000</span>
+                  <span className="text-sm font-medium">₺9,60,000</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm">iPhone 15 Pro</span>
-                  <span className="text-sm font-medium">₹8,45,000</span>
+                  <span className="text-sm font-medium">₺8,45,000</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm">MacBook Air M3</span>
-                  <span className="text-sm font-medium">₹7,20,000</span>
+                  <span className="text-sm font-medium">₺7,20,000</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm">Nike Air Max</span>
-                  <span className="text-sm font-medium">₹2,40,000</span>
+                  <span className="text-sm font-medium">₺2,40,000</span>
                 </div>
               </div>
             </div>

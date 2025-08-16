@@ -28,7 +28,7 @@ export function RevenueChart() {
         <XAxis dataKey="month" />
         <YAxis />
         <Tooltip
-          formatter={(value, name) => [`₹${value.toLocaleString()}`, name === "revenue" ? "Revenue" : "Profit"]}
+          formatter={(value, name) => [`₺${value.toLocaleString()}`, name === "revenue" ? "Revenue" : "Profit"]}
         />
         <Area type="monotone" dataKey="revenue" stroke="#3b82f6" fillOpacity={1} fill="url(#revenue)" />
         <Area type="monotone" dataKey="profit" stroke="#10b981" fillOpacity={1} fill="url(#profit)" />

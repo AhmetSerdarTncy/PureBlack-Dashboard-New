@@ -2,11 +2,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
 const topProducts = [
-  { name: "Amul Milk 1L", sales: 450, revenue: "₹22,500", trend: "up" },
-  { name: "Maggi Noodles", sales: 380, revenue: "₹7,600", trend: "up" },
-  { name: "Britannia Bread", sales: 320, revenue: "₹8,960", trend: "down" },
-  { name: "Tata Salt 1kg", sales: 290, revenue: "₹6,380", trend: "up" },
-  { name: "Parle-G Biscuits", sales: 275, revenue: "₹2,750", trend: "up" },
+  { name: "Amul Milk 1L", sales: 450, revenue: "₺22,500", trend: "up" },
+  { name: "Maggi Noodles", sales: 380, revenue: "₺7,600", trend: "up" },
+  { name: "Britannia Bread", sales: 320, revenue: "₺8,960", trend: "down" },
+  { name: "Tata Salt 1kg", sales: 290, revenue: "₺6,380", trend: "up" },
+  { name: "Parle-G Biscuits", sales: 275, revenue: "₺2,750", trend: "up" },
 ]
 
 export function TopProducts() {

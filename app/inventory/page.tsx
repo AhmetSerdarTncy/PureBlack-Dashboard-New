@@ -9,24 +9,24 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 
 export default function InventoryPage() {
   const inventoryItems = [
-    { name: "Organic Apples", category: "Groceries", stock: 245, minStock: 50, status: "In Stock", value: "₹12,250" },
+    { name: "Organic Apples", category: "Groceries", stock: 245, minStock: 50, status: "In Stock", value: "₺12,250" },
     {
       name: "Samsung Galaxy S24",
       category: "Electronics",
       stock: 12,
       minStock: 20,
       status: "Low Stock",
-      value: "₹9,60,000",
+      value: "₺9,60,000",
     },
-    { name: "Nike Air Max", category: "Fashion", stock: 8, minStock: 15, status: "Critical", value: "₹80,000" },
-    { name: "Coffee Beans", category: "Groceries", stock: 156, minStock: 30, status: "In Stock", value: "₹31,200" },
+    { name: "Nike Air Max", category: "Fashion", stock: 8, minStock: 15, status: "Critical", value: "₺80,000" },
+    { name: "Coffee Beans", category: "Groceries", stock: 156, minStock: 30, status: "In Stock", value: "₺31,200" },
     {
       name: "Wireless Headphones",
       category: "Electronics",
       stock: 45,
       minStock: 25,
       status: "In Stock",
-      value: "₹2,25,000",
+      value: "₺2,25,000",
     },
   ]
 
@@ -75,7 +75,7 @@ export default function InventoryPage() {
             <TrendingUp className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">₹45,67,890</div>
+            <div className="text-2xl font-bold">₺45,67,890</div>
             <p className="text-xs text-muted-foreground">
               <span className="text-green-600">+8.2%</span> from last month
             </p>
@@ -194,7 +194,7 @@ export default function InventoryPage() {
               </div>
               <div className="flex justify-between">
                 <span className="text-sm">Value</span>
-                <span className="font-medium">₹18,45,200</span>
+                <span className="font-medium">₺18,45,200</span>
               </div>
             </div>
           </CardContent>
@@ -217,7 +217,7 @@ export default function InventoryPage() {
               </div>
               <div className="flex justify-between">
                 <span className="text-sm">Value</span>
-                <span className="font-medium">₹22,15,450</span>
+                <span className="font-medium">₺22,15,450</span>
               </div>
             </div>
           </CardContent>
@@ -240,7 +240,7 @@ export default function InventoryPage() {
               </div>
               <div className="flex justify-between">
                 <span className="text-sm">Value</span>
-                <span className="font-medium">₹5,07,240</span>
+                <span className="font-medium">₺5,07,240</span>
               </div>
             </div>
           </CardContent>
